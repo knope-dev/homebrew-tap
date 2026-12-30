@@ -7,9 +7,9 @@ class Knope < Formula
   head "https://github.com/knope-dev/knope.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/knope-dev/homebrew-tap/releases/download/knope-0.24.0"
-    sha256 cellar: :any, arm64_sequoia: "d0040ae113a671037ebc955b8c473850e5727d3a0aa92cb9e31bd523deef7a88"
-    sha256 cellar: :any, x86_64_linux:  "07e8b97ec0651f9c24e56c0466cad7420e4ce27553cd9425545052c12083c763"
+    root_url "https://github.com/knope-dev/homebrew-tap/releases/download/knope-0.24.1"
+    sha256 cellar: :any, arm64_sequoia: "f3a5978fc70c54e99578d82cb8eec8c80b4762b22a06624d30818b78db87aa20"
+    sha256 cellar: :any, x86_64_linux:  "15144f885d667e89ebe17cc404e62da2e54ec63a789b03c7f4a968e9f6701db8"
   end
 
   depends_on "rust" => :build
